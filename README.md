@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I am DONG Jiangwen, and this is my [Homepage](https://jiangwen-dong.github.io/).
+
+### Contact
+
+💬 email: jiohadjw@gmail.com
