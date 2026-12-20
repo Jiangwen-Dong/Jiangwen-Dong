@@ -1,52 +1,92 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
   <title id="title">Jiangwen Dong</title>
   <desc id="desc">AI Infrastructure, LLMs, and Agentic AI. A stack of compute chips connected by circuit traces.</desc>
+  <style>
+    @media (max-width: 480px) {
+      #name { transform: translateY(91px) scale(1.1); }
+      #topics { transform: translateY(145px) scale(1.5); }
+      #topic-break { display: none; }
+      #models { transform: translateY(32px); }
+      #signals { transform: scale(.87, 1); }
+    }
+  </style>
   <defs>
-    <linearGradient id="ink" x2="1" y2=".6">
-      <stop stop-color="#081c34"/>
-      <stop offset=".6" stop-color="#102c54"/>
-      <stop offset="1" stop-color="#0a2244"/>
+    <linearGradient id="sky" x2="1" y2=".9">
+      <stop stop-color="#f3faff"/>
+      <stop offset=".52" stop-color="#e5f4ff"/>
+      <stop offset="1" stop-color="#e9e7ff"/>
     </linearGradient>
-    <radialGradient id="light">
-      <stop stop-color="#256ee7" stop-opacity=".7"/>
-      <stop offset="1" stop-color="#1147a7" stop-opacity="0"/>
+    <radialGradient id="glow">
+      <stop stop-color="#8dd6ff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#a9deff" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="glass" x2=".8" y2="1">
-      <stop stop-color="#349bff"/>
-      <stop offset=".55" stop-color="#1866dd"/>
-      <stop offset="1" stop-color="#103b9a"/>
+    <radialGradient id="shadow">
+      <stop stop-color="#2e64c6" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#2e64c6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="reflection">
+      <stop stop-color="#fff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="surface" x2=".7" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".55" stop-color="#e4f6ff"/>
+      <stop offset="1" stop-color="#b9dcff"/>
+    </linearGradient>
+    <linearGradient id="middle" x2=".75" y2="1">
+      <stop stop-color="#c0f1ff"/>
+      <stop offset="1" stop-color="#68a6ff"/>
+    </linearGradient>
+    <linearGradient id="base" x2=".7" y2="1">
+      <stop stop-color="#87c5ff"/>
+      <stop offset="1" stop-color="#5062d8"/>
     </linearGradient>
     <linearGradient id="edge">
-      <stop stop-color="#205bc2"/>
-      <stop offset=".48" stop-color="#308af1"/>
-      <stop offset=".52" stop-color="#103483"/>
-      <stop offset="1" stop-color="#1b5dcc"/>
+      <stop stop-color="#4e94f4"/>
+      <stop offset=".46" stop-color="#8eceff"/>
+      <stop offset=".52" stop-color="#3551c8"/>
+      <stop offset="1" stop-color="#4474e5"/>
     </linearGradient>
-    <linearGradient id="core" x2=".3" y2="1">
-      <stop stop-color="#f6fcff"/>
-      <stop offset="1" stop-color="#84e5ff"/>
+    <linearGradient id="silicon" x2=".85" y2="1">
+      <stop stop-color="#54bcff"/>
+      <stop offset=".5" stop-color="#287bf7"/>
+      <stop offset="1" stop-color="#2449c5"/>
+    </linearGradient>
+    <linearGradient id="core" x2=".4" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#bcefff"/>
     </linearGradient>
     <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse">
-      <circle cx="4" cy="4" r=".9" fill="#a3d6ff" opacity=".25"/>
+      <circle cx="4" cy="4" r=".9" fill="#6694d6" opacity=".3"/>
     </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".33" stop-color="#fff"/>
+      <stop offset=".86" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".25"/>
+    </linearGradient>
+    <mask id="fade-grid">
+      <rect x="505" width="455" height="240" fill="url(#fade)"/>
+    </mask>
     <clipPath id="panel"><rect width="960" height="240" rx="17"/></clipPath>
-    <g id="traces" fill="none" stroke-linejoin="round" stroke-linecap="round">
-      <path d="M-74 94h-43l-36-36h-44m124 56h-58l-29-29h-17m103 51h-56l-27 27h-60m128-14h-23l-38 38h-22" stroke="#397cdf" stroke-width="1.5"/>
-      <path d="M-78 125h-75l-14 14h-37m113-38h-39l-20-20" stroke="#6ce8fc" stroke-width="1.6"/>
-      <g fill="#122e58" stroke="#63bfff" stroke-width="2">
-        <circle cx="-197" cy="58" r="4"/>
-        <circle cx="-217" cy="163" r="4"/>
+    <g id="traces" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-60 94h-57l-36-36h-42m135 55h-71l-28-28h-18m117 51h-70l-27 27h-47m144-14h-52l-38 38h-22" stroke="#8db9f5" stroke-width="1.8"/>
+      <path d="M-60 125h-93l-14 14h-24m131-38h-70l-20-20" stroke="#4186ed" stroke-width="2"/>
+      <g fill="#f8fcff" stroke="#6aa3ee" stroke-width="2">
+        <circle cx="-195" cy="58" r="4"/>
+        <circle cx="-204" cy="163" r="4"/>
         <circle cx="-172" cy="187" r="3"/>
         <circle cx="-177" cy="85" r="2.5"/>
       </g>
-      <circle cx="-204" cy="139" r="3.6" fill="#8bf4ff"/>
-      <rect x="-151" y="122" width="15" height="6" rx="3" fill="#ffcc79"/>
+      <circle cx="-191" cy="139" r="4" fill="#347cee"/>
+      <rect x="-151" y="122" width="15" height="6" rx="3" fill="#f2a340"/>
     </g>
     <g id="layer" stroke-linejoin="round">
-      <path d="M-103 0v10q0 4 7 7l88 42q8 4 16 0l88-42q7-3 7-7V0" fill="url(#edge)" stroke="#549cf8" stroke-width="1.2"/>
-      <path d="M-96-6l88-42q8-4 16 0L96-6q14 6 0 12L8 48q-8 4-16 0L-96 6q-14-6 0-12Z" fill="url(#glass)" stroke="#8cdbff" stroke-width="2"/>
-      <path d="M-81 2 0 41 81 2M-65 20l33 16m48 8 27-13" stroke="#83eeff" stroke-linecap="round" fill="none" stroke-width="1.6"/>
-      <path d="m54 26 6-3m5-2 6-3m5-2 6-3" stroke="#b6f5ff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-103 0v10q0 4 7 7l88 42q8 4 16 0l88-42q7-3 7-7V0" fill="url(#edge)" stroke="#387ddd" stroke-width="1.4"/>
+      <path d="M-96-6l88-42q8-4 16 0L96-6q14 6 0 12L8 48q-8 4-16 0L-96 6q-14-6 0-12Z" stroke="#5598ed" stroke-width="1.5"/>
+      <path d="M-80 1-4 37q4 2 8 0L80 1" stroke="url(#reflection)" fill="none" stroke-width="1.4"/>
+      <path d="M-98 5-8 48q8 4 16 0L98 5" stroke="#f6fcff" fill="none" stroke-width="2"/>
+      <path d="m54 30 5-2.5m5-2.5 5-2.5m5-2.5 5-2.5" stroke="#d4f6ff" stroke-width="2.6" stroke-linecap="round"/>
     </g>
     <g id="pads" fill="url(#core)">
       <rect x="-25" y="-7" width="14" height="14" rx="2"/>
@@ -55,26 +95,34 @@
     </g>
   </defs>
   <g clip-path="url(#panel)">
-    <rect width="960" height="240" fill="url(#ink)"/>
-    <ellipse cx="739" cy="115" rx="300" ry="215" fill="url(#light)"/>
-    <rect width="455" height="240" x="505" fill="url(#grid)"/>
-    <g transform="translate(730 0)">
-      <use xlink:href="#traces"/>
-      <use xlink:href="#traces" transform="translate(0 240) scale(-1 -1)"/>
-      <use xlink:href="#layer" y="152" opacity=".78"/>
-      <use xlink:href="#layer" y="113" opacity=".92"/>
-      <use xlink:href="#layer" y="74"/>
+    <rect width="960" height="240" fill="url(#sky)"/>
+    <ellipse cx="739" cy="115" rx="300" ry="215" fill="url(#glow)"/>
+    <rect width="455" height="240" x="505" fill="url(#grid)" mask="url(#fade-grid)"/>
+    <g transform="translate(736 0)">
+      <ellipse cy="190" rx="133" ry="42" fill="url(#shadow)"/>
+      <g id="signals">
+        <use xlink:href="#traces"/>
+        <use xlink:href="#traces" transform="translate(0 240) scale(-1 -1)"/>
+      </g>
+      <use xlink:href="#layer" y="152" fill="url(#base)"/>
+      <use xlink:href="#layer" y="113" fill="url(#middle)"/>
+      <use xlink:href="#layer" y="74" fill="url(#surface)"/>
       <g transform="matrix(.91 .435 -.91 .435 0 71)">
-        <rect x="-39" y="-39" width="78" height="78" rx="8" fill="none" stroke="#83d9ff" stroke-width="1.5"/>
-        <rect x="-31" y="-31" width="62" height="62" rx="5" fill="#0d3c86" stroke="#cdf7ff" stroke-width="2"/>
+        <rect x="-39" y="-39" width="78" height="78" rx="8" fill="none" stroke="#74aff7" stroke-width="1.5"/>
+        <rect x="-31" y="-31" width="62" height="62" rx="5" fill="url(#silicon)" stroke="#367dea" stroke-width="2"/>
         <use xlink:href="#pads" y="-18"/>
         <use xlink:href="#pads"/>
         <use xlink:href="#pads" y="18"/>
       </g>
     </g>
-    <g font-family="'Helvetica Neue', Arial, sans-serif">
-      <text x="46" y="119" fill="#fff" font-size="64" font-weight="700" letter-spacing="-2.1" textLength="448" lengthAdjust="spacingAndGlyphs">Jiangwen Dong</text>
-      <text x="49" y="166" fill="#a3e3ff" font-size="27" font-weight="500" textLength="437" lengthAdjust="spacingAndGlyphs">AI Infrastructure · LLMs · Agentic AI</text>
+    <g transform="translate(49 0)" font-family="'Helvetica Neue', Arial, sans-serif">
+      <text id="name" x="-3" transform="translate(0 119)" fill="#162f5c" font-size="64" font-weight="700" letter-spacing="-2.1" textLength="448" lengthAdjust="spacingAndGlyphs">Jiangwen Dong</text>
+      <g id="topics" transform="translate(0 166)" fill="#2a5796" font-size="27" font-weight="500">
+        <text textLength="197" lengthAdjust="spacingAndGlyphs">AI Infrastructure</text>
+        <circle id="topic-break" cx="211" cy="-9" r="2.5"/>
+        <text id="models" transform="translate(225 0)" textLength="212" lengthAdjust="spacingAndGlyphs">LLMs · Agentic AI</text>
+      </g>
     </g>
   </g>
+  <rect x=".75" y=".75" width="958.5" height="238.5" rx="16.25" fill="none" stroke="#c4d9f5" stroke-width="1.5"/>
 </svg>
